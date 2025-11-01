@@ -1,0 +1,29 @@
+[
+  {
+    "app": "0x8c95c58Dd2765415BCF8314afFB9E72dC3975bB9",
+    "dealid": "0x43226755ee40faad1df4d93f714913741f6b4c12238bfbfea26c68c15b83fbf5",
+    "taskids": [
+      "0x540b52ccf09c48e960a480a754e87e2d719182f6f16a55f274701b57c1e91df6"
+    ],
+    "txHash": "0x3bf308bfa8714aa674eada892c783c1eeb5c5f3eafd747f58919b4e628e7874c",
+    "date": "2025-11-01T07:06:23.537Z"
+  },
+  {
+    "app": "0xa620820d2953912373b02fDc75c84b3D327d922D",
+    "dealid": "0x2f317269addf0e3bf9f81006eacd78df59cdd688067cfa1c813fb6c05b9ab78c",
+    "taskids": [
+      "0xfd5e0c9dde7948c587bf16d80c5b4d56bfba99f42a208864eec1344ef1f7aeb4"
+    ],
+    "txHash": "0x243724ccdb15e1c2c58817d46b18ed52ccbf5c40559b73d6e02275bf771482ea",
+    "date": "2025-11-01T06:55:08.604Z"
+  },
+  {
+    "app": "0x73975fD291b072498b42ECCab7EEe50d7A989BCb",
+    "dealid": "0x6a7299745dba0663238a533779f3e258350bbd32d897e9426a57477575b2e046",
+    "taskids": [
+      "0x26e3f6a674509d908991912b9a96588b1dc7a0081ac7bb3647881e6f0db5529e"
+    ],
+    "txHash": "0x1e99137ebf57369a22a6a2935a1c72a78ff1547d55b83f52c1d717ff9bb98298",
+    "date": "2025-11-01T06:42:24.879Z"
+  }
+]
